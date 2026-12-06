@@ -10,7 +10,7 @@ weight = 1
 
 # Telegram groups
 ### Demoparty
-* [БуChaos](https://t.me/buhaos) — Неформально абьюзивное объединение ламповых Спектрумистов и Амижников
+* [БуChaos](https://t.me/buchaos) — Неформально абьюзивное объединение ламповых Спектрумистов и Амижников
 * [CAFePARTY](https://t.me/CAFe_Demoparty) — CAFe demoparty
 * [Chaos Constructions Demo\Retro](https://t.me/chaosconstructions) — Демопати Сhaos constructions
 * [CSP anti chat](https://t.me/csp_chatiq) — Crazy Siberian Party
@@ -46,7 +46,7 @@ weight = 1
 * [ZX Evolution](https://t.me/zxevo) — Платформа ZX Evolution (Base config)
 * [ATM, zxevo, baseconf](https://t.me/atm_zxevo_baseconf) — Всё, что относится к ZX Evolution и бейсконфе, АТМ2, АТМ3 и подобному
 #### ZX Evo TS config
-* [TS Config](https://t.me/tsconf) — Конфигурация TS Config
+* TS Config — Конфигурация TS Config (закрытый чат)
 #### ZX Spectrum Next
 * [ZX Spectrum Next](https://t.me/specnext) — Русскоязычный чат для общения владельцев и интересующихся компьютером ZX Spectrum Next
 * [Spectrum Next](https://t.me/zxnext) — Испано- и Англоязычный чат по тематике ZX Spectrum Next
