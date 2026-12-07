@@ -147,3 +147,11 @@ weight = 3
 * [ZX Spectrum ROM modifications](https://github.com/nagydani/zx-rom-mods) — repository contains source files for various modifications for the ROM of ZX Spectrum. It also contains a complete buildable assembly source of the ROM, containing these and others' known modifications from various sources
 * [PrettyBasic](https://github.com/reclaimed/prettybasic) — ZX Spectrum 1982 ROM with syntax highlighting
 * [Solo Forth](https://github.com/programandala-net/solo-forth) — Standard Forth system for ZX Spectrum 128 and compatible computers, with disk drives.
+* [SAMBA-Server](https://git.alexkorochinskiy.ru/alex/SAMBA-Server) — SMB-сервер для ZX Evolution/TS-Conf и ESP32-S3 (ZiFi32): плагин Wild Commander со встроенным ELF, файловый обмен с SD по Wi-Fi.
+* [ZIFI32--ESP32-](https://git.alexkorochinskiy.ru/alex/ZIFI32--ESP32-) — Прошивка для ESP32-S3
+* [neon-voyage](https://git.alexkorochinskiy.ru/alex/neon-voyage) — neon-voyage vdak2 demo
+* [DOOM](https://git.alexkorochinskiy.ru/alex/DOOM) — DOOM
+* [ZiFi client](https://git.alexkorochinskiy.ru/alex/ZiFi) — ZiFi client (Оригинальный проект давно не поддерживается автором, поэтому часть функций я переделал под текущее состояние сети и сервисов.)
+* [VGMPLAY.WMF](https://git.alexkorochinskiy.ru/alex/VGMPLAY.WMF) — VGM/VGZ player plugin for Wild Commander (WC) on ZX Spectrum TSConfig with MultiSound FPGA sound card. Written in C (SDCC) + Z80 assembly.
+* [ftview](https://git.alexkorochinskiy.ru/alex/ftview) — ftview для использования совместно с xmplayer
+* [xmplayer](https://git.alexkorochinskiy.ru/alex/xmplayer) — Плагин для Wild Commander воспроизводящий xm, xmz и s3m файлы через ESP32 (ZiFi32)
